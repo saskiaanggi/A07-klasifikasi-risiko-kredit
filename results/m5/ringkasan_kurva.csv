@@ -1,0 +1,6 @@
+,nilai
+pr_auc,0.5632
+roc_auc,0.7874
+brier,0.1783
+rata_probabilitas,0.4244
+base_rate,0.2213

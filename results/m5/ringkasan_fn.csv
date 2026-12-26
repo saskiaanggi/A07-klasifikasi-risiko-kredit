@@ -1,0 +1,6 @@
+,nilai
+FN_tanpa_keterlambatan,0.7849
+FN_dekat_ambang,0.2549
+penunggak_tanpa_keterlambatan,0.3488
+recall_tanpa_keterlambatan,0.0611
+recall_pernah_terlambat,0.8622
