@@ -1,7 +1,0 @@
-fitur,rumus,informasi
-n_late_months,jumlah PAY_1..6 > 0,frekuensi keterlambatan
-max_delay,maksimum PAY_1..6,keterlambatan terparah
-utilization,BILL_AMT1 / LIMIT_BAL,pemakaian limit
-pay_ratio,total PAY_AMT / (total BILL_AMT positif + 1),porsi tagihan yang dibayar
-avg_bill,rata-rata BILL_AMT1..6,tingkat tagihan
-avg_pay_amt,rata-rata PAY_AMT1..6,kemampuan membayar

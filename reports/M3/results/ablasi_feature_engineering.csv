@@ -1,5 +1,0 @@
-Model,Fitur turunan,Recall,F1,PR-AUC,ROC-AUC
-Logistic Regression (BASELINE),tanpa,0.2477,0.3611,0.5033,0.7483
-Logistic Regression (BASELINE),dengan,0.319,0.4194,0.5097,0.7621
-Random Forest,tanpa,0.6052,0.5477,0.5574,0.7839
-Random Forest,dengan,0.6122,0.5441,0.5596,0.787
